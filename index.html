@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>💀 النظام تحت السيطرة</title>
+  <style>
+    body {
+      background-color: black;
+      color: red;
+      text-align: center;
+      font-family: 'Courier New', monospace;
+      animation: shake 0.3s infinite;
+    }
+
+    @keyframes shake {
+      0% { transform: translate(1px, 1px); }
+      25% { transform: translate(-2px, -3px); }
+      50% { transform: translate(3px, 2px); }
+      75% { transform: translate(-1px, -2px); }
+      100% { transform: translate(1px, 2px); }
+    }
+  </style>
+</head>
+<body>
+  <h1>🔥 جاري اختراق النظام...</h1>
+
+  <!-- الأصوات -->
+  <audio id="startSound" src="WEBSITER/audio/Creepy HD Audio [WARNING _ REALLY CREEPY].mp3" preload="auto"></audio>
+  <audio id="scream1" src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_6f1c8b6f3e.mp3?filename=creepy-sound-1-10169.mp3" preload="auto"></audio>
+  <audio id="scream2" src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_6f1c8b6f3e.mp3?filename=creepy-sound-1-10169.mp3" preload="auto"></audio>
+<audio id="WEBSITER/audio/Creepy HD Audio [WARNING _ REALLY CREEPY].mp3" preload="auto"></audio>
+  <script>
+    const scaryTexts = [
+      "تم اختراق النظام!",
+      "لا مهرب...",
+      "التحكم الكامل انتقل إلينا.",
+      "تأخر الوقت!",
+      "نراك الآن...",
+      "أنت تحت المراقبة"
+    ];
+
+    const scaryImages = [
+      "https://images.pexels.com/photos/619419/pexels-photo-619419.jpeg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWPnEIP-GQx-4Cfbgsv08g3ZUEnFZAsQV6AWECXNzuYsF9mevrZTpBXtOy91lt6qRll8w&usqp=CAU",
+      "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/fe06b116-50aa-4f17-ba4e-3bc2003cc94a/di71m74-58674efa-db08-492c-a79c-fdd565e6bdb1.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2ZlMDZiMTE2LTUwYWEtNGYxNy1iYTRlLTNiYzIwMDNjYzk0YVwvZGk3MW03NC01ODY3NGVmYS1kYjA4LTQ5MmMtYTc5Yy1mZGQ1NjVlNmJkYjEuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.aD5BKjaZRfiJGWf5R50bCN3mUU6mUXkHeTkrrFH8F_Y",
+      "https://substackcdn.com/image/fetch/w_520,h_272,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b184252-b0e7-4ca2-a97f-d5a0086c6dbd_1050x700.jpeg",
+       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRokn8V0kXCGhLZzDKrwMwu0EefgVIyD--mkusXq0KdMNBubeEAcc-O2DC35N7X0ueZtd0&usqp=CAU",
+       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmEFcQwSNonYebjvke0MoF94xqAdX-KL8s2bcKA30t60up7lqKa2u5UwzpZaDWlrm_XUg&usqp=CAU",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGtKGNfRlB8dKXsGKl37Vgu6itmfg0DDSqRgb6dF-b2VL_AJoTIqNoQO1cgIkhH5Vx33E&usqp=CAU",
+    "https://37.media.tumblr.com/1fde095337caa0585da0952b339a3bdc/tumblr_my7laru9FI1r0tytoo1_400.gif",
+    "https://i.pinimg.com/736x/b1/f8/f5/b1f8f5d07894ea4787ca03afc8fcf62c.jpg",
+    "https://vid.alarabiya.net/images/2023/02/27/2c6b89cd-925c-4fba-8102-52e2bbebb7f1/2c6b89cd-925c-4fba-8102-52e2bbebb7f1.PNG?crop=1:1&width=1000",
+"https://media.elbalad.news/2024/10/large/1027/4/614.jpg",
+
+  ];
+
+    function getRandomInt(min, max) {
+      return Math.floor(Math.random() * (max - min) + min);
+    }
+
+    function playRandomScream() {
+      const sounds = ['scream1', 'scream2'];
+      const sound = document.getElementById(sounds[getRandomInt(0, sounds.length)]);
+      sound.play();
+    }
+
+    function openRandomWindow(i) {
+      const screenW = screen.availWidth;
+      const screenH = screen.availHeight;
+      const width = getRandomInt(300, 500);
+      const height = getRandomInt(300, 500);
+      const left = getRandomInt(0, screenW - width);
+      const top = getRandomInt(0, screenH - height);
+
+      const win = window.open("", "", `width=${width},height=${height},left=${left},top=${top}`);
+      if (!win) return;
+
+      win.document.body.style.margin = "0";
+      win.document.body.style.background = "black";
+      win.document.body.style.color = "red";
+      win.document.title = "👁️‍🗨️";
+
+      if (Math.random() > 0.5) {
+        const img = scaryImages[getRandomInt(0, scaryImages.length)];
+        win.document.body.innerHTML = `<img src="${img}" style="width:100%;height:100%;object-fit:cover;">`;
+      } else {
+        const text = scaryTexts[getRandomInt(0, scaryTexts.length)];
+        win.document.body.innerHTML = `<div style="display:flex;justify-content:center;align-items:center;height:100%;font-size:28px;">${text}</div>`;
+      }
+
+      if (Math.random() > 0.3) playRandomScream();
+    }
+
+    function startMadness() {
+      document.getElementById("startSound").play();
+
+      let i = 0;
+      const maxWindows = 500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000; // غيّري الرقم ده لو عايزة أكتر
+
+      const interval = setInterval(() => {
+        if (i >= maxWindows) {
+          clearInterval(interval);
+        } else {
+          openRandomWindow(i);
+          i++;
+        }
+      }, 0.10); // افتح كل نافذة كل 000 ملي ثانية
+    }
+
+    // شغّلي الجنون تلقائي بعد تحميل الصفحة
+    window.onload = () => {
+      setTimeout(startMadness, 0.10); // يبدأ بعد نصف ثانية
+    }
+  </script>
+</body>
+</html>
